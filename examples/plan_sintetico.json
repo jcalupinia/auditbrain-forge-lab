@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "revision": 1,
+  "objective": "Organizador ficticio de tareas",
+  "approvals": {
+    "alcance": {
+      "approved": true,
+      "revision": 1,
+      "approver": "propietario-ficticio",
+      "evidence": "DEMO-ALCANCE-01"
+    },
+    "plan": {
+      "approved": true,
+      "revision": 1,
+      "approver": "propietario-ficticio",
+      "evidence": "DEMO-PLAN-01"
+    }
+  },
+  "tests": []
+}
